@@ -1,0 +1,12 @@
+*
+browser = chrome
+url = *****
+*LoginPage
+usernameOrEmail = *****
+password = *****
+*PackagesPage
+packageName = TestPackage
+packagePrice = 300
+productNameOne = ProductOne (ID: 1130)
+productNameTwo = ProductTwo (ID: 1133)
+shortDescription = Test description for test package.
